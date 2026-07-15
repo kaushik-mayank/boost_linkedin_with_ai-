@@ -1,0 +1,192 @@
+{
+  "project": "1",
+  "week": 2,
+  "plan": {
+    "week_theme": "Exploring the intersection of tech and innovation for startup growth",
+    "reasoning": "Given the lack of data from last week, we're experimenting with different formats and content pillars to gauge audience response. We're focusing on creating engaging hooks to drive visibility and appeal. Our goal is to attract 10-20 new followers and spark meaningful conversations.",
+    "posts": [
+      {
+        "day": "Monday",
+        "format": "story",
+        "funnel_job": "reach",
+        "hook": "I still remember the day I realized my startup was stuck in neutral",
+        "caption": "I was trying to scale, but everything felt like a struggle. That's when I discovered the power of leveraging tech trends to drive growth. What's the most significant challenge you're facing in your startup journey?",
+        "hashtags": [
+          "startupgrowth",
+          "techtrends",
+          "innovation",
+          "founderstories",
+          "scalability"
+        ],
+        "tag_suggestions": "Startup founders, innovation experts, and tech industry thought leaders to spark meaningful conversations",
+        "best_time": "10am, when startup founders are most active and looking for morning inspiration",
+        "image_idea": "A photo of a person stuck in a maze, with a subtle tech-themed background",
+        "image_prompt": "Person lost in a maze, warm lighting, muted tech-inspired backdrop with circuit patterns, earthy tones, centered composition, sense of calm frustration.",
+        "post_code": "P1-W2-01"
+      },
+      {
+        "day": "Tuesday",
+        "format": "contrarian take",
+        "funnel_job": "trust",
+        "hook": "You've been told to always follow the latest tech trends, but what if that's a mistake?",
+        "caption": "In reality, blindly following trends can lead to wasted resources and distraction. Instead, focus on understanding the underlying needs of your customers. What's the most overhyped tech trend in your opinion?",
+        "hashtags": [
+          "techdebate",
+          "innovation",
+          "customerfirst",
+          "startupadvice"
+        ],
+        "tag_suggestions": "Tech industry experts, startup mentors, and customer experience specialists to encourage debate",
+        "best_time": "2pm, when professionals are taking a break and looking for thought-provoking content",
+        "image_idea": "A split-screen image with a trendy tech gadget on one side and a customer-centric design on the other",
+        "image_prompt": "Split-screen image: modern gadget on left, minimalist customer-centric design on right, warm neutral colors, soft natural light, emphasizing contrast between technology and human-centered approach.",
+        "post_code": "P1-W2-02"
+      },
+      {
+        "day": "Wednesday",
+        "format": "how-to list",
+        "funnel_job": "trust",
+        "hook": "Want to know the secret to making your startup more innovative?",
+        "caption": "It starts with embracing a culture of experimentation. Here are 3 ways to foster innovation in your team: 1. Encourage wild ideas, 2. Provide resources for prototyping, 3. Celebrate failures as learning opportunities",
+        "hashtags": [
+          "innovation",
+          "startupculture",
+          "experimentation",
+          "teammanagement"
+        ],
+        "tag_suggestions": "Innovation consultants, startup coaches, and team leaders to share their expertise",
+        "best_time": "12pm, when teams are discussing their projects and looking for inspiration",
+        "image_idea": "An illustration of a lightbulb with gears and cogs inside, symbolizing innovative thinking",
+        "image_prompt": "Warm golden lightbulb with intricate brass gears and cogs, rustic industrial style, inviting mood, earthy tones, centered composition.",
+        "post_code": "P1-W2-03"
+      },
+      {
+        "day": "Thursday",
+        "format": "personal lesson",
+        "funnel_job": "trust",
+        "hook": "I learned a valuable lesson about scalability the hard way",
+        "caption": "My startup was growing rapidly, but our systems weren't keeping up. We had to pivot and invest in more robust infrastructure. What's the most important lesson you've learned about scalability?",
+        "hashtags": [
+          "scalability",
+          "startupgrowth",
+          "lessonlearned",
+          "founderstories"
+        ],
+        "tag_suggestions": "Startup founders, scalability experts, and industry thought leaders to share their experiences",
+        "best_time": "4pm, when professionals are reflecting on their day and looking for relatable stories",
+        "image_idea": "A photo of a person looking at a graph with a steep growth curve, with a subtle hint of infrastructure in the background",
+        "image_prompt": "Warmly lit person studying a steep growth graph, subtle urban infrastructure blur in background, earthy tones, natural light, centered composition.",
+        "post_code": "P1-W2-04"
+      },
+      {
+        "day": "Friday",
+        "format": "question/poll-style",
+        "funnel_job": "reach",
+        "hook": "What's the biggest challenge you're facing in your startup journey?",
+        "caption": "Is it finding talent, securing funding, or something else? Let's discuss and see if we can help each other out. Cast your vote: A) Talent acquisition, B) Funding, C) Other (share in comments)",
+        "hashtags": [
+          "startupchallenges",
+          "founderstories",
+          "communitysupport"
+        ],
+        "tag_suggestions": "Startup founders, industry experts, and community leaders to encourage discussion",
+        "best_time": "10am, when startup founders are looking for community support and connection",
+        "image_idea": "Text-only, with a bold font to make the question stand out",
+        "image_prompt": "Warm background, bold sans-serif font, centered, with ample whitespace, muted earth tones, intimate mood, emphasizing a singular, powerful question mark.",
+        "post_code": "P1-W2-05"
+      }
+    ]
+  },
+  "posts": [
+    {
+      "day": "Monday",
+      "format": "story",
+      "funnel_job": "reach",
+      "hook": "I still remember the day I realized my startup was stuck in neutral",
+      "caption": "I was trying to scale, but everything felt like a struggle. That's when I discovered the power of leveraging tech trends to drive growth. What's the most significant challenge you're facing in your startup journey?",
+      "hashtags": [
+        "startupgrowth",
+        "techtrends",
+        "innovation",
+        "founderstories",
+        "scalability"
+      ],
+      "tag_suggestions": "Startup founders, innovation experts, and tech industry thought leaders to spark meaningful conversations",
+      "best_time": "10am, when startup founders are most active and looking for morning inspiration",
+      "image_idea": "A photo of a person stuck in a maze, with a subtle tech-themed background",
+      "image_prompt": "Person lost in a maze, warm lighting, muted tech-inspired backdrop with circuit patterns, earthy tones, centered composition, sense of calm frustration.",
+      "post_code": "P1-W2-01"
+    },
+    {
+      "day": "Tuesday",
+      "format": "contrarian take",
+      "funnel_job": "trust",
+      "hook": "You've been told to always follow the latest tech trends, but what if that's a mistake?",
+      "caption": "In reality, blindly following trends can lead to wasted resources and distraction. Instead, focus on understanding the underlying needs of your customers. What's the most overhyped tech trend in your opinion?",
+      "hashtags": [
+        "techdebate",
+        "innovation",
+        "customerfirst",
+        "startupadvice"
+      ],
+      "tag_suggestions": "Tech industry experts, startup mentors, and customer experience specialists to encourage debate",
+      "best_time": "2pm, when professionals are taking a break and looking for thought-provoking content",
+      "image_idea": "A split-screen image with a trendy tech gadget on one side and a customer-centric design on the other",
+      "image_prompt": "Split-screen image: modern gadget on left, minimalist customer-centric design on right, warm neutral colors, soft natural light, emphasizing contrast between technology and human-centered approach.",
+      "post_code": "P1-W2-02"
+    },
+    {
+      "day": "Wednesday",
+      "format": "how-to list",
+      "funnel_job": "trust",
+      "hook": "Want to know the secret to making your startup more innovative?",
+      "caption": "It starts with embracing a culture of experimentation. Here are 3 ways to foster innovation in your team: 1. Encourage wild ideas, 2. Provide resources for prototyping, 3. Celebrate failures as learning opportunities",
+      "hashtags": [
+        "innovation",
+        "startupculture",
+        "experimentation",
+        "teammanagement"
+      ],
+      "tag_suggestions": "Innovation consultants, startup coaches, and team leaders to share their expertise",
+      "best_time": "12pm, when teams are discussing their projects and looking for inspiration",
+      "image_idea": "An illustration of a lightbulb with gears and cogs inside, symbolizing innovative thinking",
+      "image_prompt": "Warm golden lightbulb with intricate brass gears and cogs, rustic industrial style, inviting mood, earthy tones, centered composition.",
+      "post_code": "P1-W2-03"
+    },
+    {
+      "day": "Thursday",
+      "format": "personal lesson",
+      "funnel_job": "trust",
+      "hook": "I learned a valuable lesson about scalability the hard way",
+      "caption": "My startup was growing rapidly, but our systems weren't keeping up. We had to pivot and invest in more robust infrastructure. What's the most important lesson you've learned about scalability?",
+      "hashtags": [
+        "scalability",
+        "startupgrowth",
+        "lessonlearned",
+        "founderstories"
+      ],
+      "tag_suggestions": "Startup founders, scalability experts, and industry thought leaders to share their experiences",
+      "best_time": "4pm, when professionals are reflecting on their day and looking for relatable stories",
+      "image_idea": "A photo of a person looking at a graph with a steep growth curve, with a subtle hint of infrastructure in the background",
+      "image_prompt": "Warmly lit person studying a steep growth graph, subtle urban infrastructure blur in background, earthy tones, natural light, centered composition.",
+      "post_code": "P1-W2-04"
+    },
+    {
+      "day": "Friday",
+      "format": "question/poll-style",
+      "funnel_job": "reach",
+      "hook": "What's the biggest challenge you're facing in your startup journey?",
+      "caption": "Is it finding talent, securing funding, or something else? Let's discuss and see if we can help each other out. Cast your vote: A) Talent acquisition, B) Funding, C) Other (share in comments)",
+      "hashtags": [
+        "startupchallenges",
+        "founderstories",
+        "communitysupport"
+      ],
+      "tag_suggestions": "Startup founders, industry experts, and community leaders to encourage discussion",
+      "best_time": "10am, when startup founders are looking for community support and connection",
+      "image_idea": "Text-only, with a bold font to make the question stand out",
+      "image_prompt": "Warm background, bold sans-serif font, centered, with ample whitespace, muted earth tones, intimate mood, emphasizing a singular, powerful question mark.",
+      "post_code": "P1-W2-05"
+    }
+  ]
+}

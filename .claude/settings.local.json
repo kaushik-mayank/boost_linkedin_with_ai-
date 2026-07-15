@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile app.py ui_components.py core/db.py core/memory.py core/files.py agent/brain.py agent/orchestrator.py agent/prompts.py agent/images.py)",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "Bash(streamlit run *)",
+      "Read(//tmp/**)",
+      "Bash(python -m streamlit run app.py --server.headless true --server.port 8501)",
+      "Bash(curl -s -o /tmp/streamlit_page.html -w \"HTTP %{http_code}\\\\n\" http://localhost:8501/)",
+      "Bash(sleep 2 && cat /tmp/streamlit_boot.log)",
+      "Bash(pkill -f \"streamlit run app.py\")",
+      "Bash(rm data/agency.db.bak-precheck)"
+    ]
+  }
+}

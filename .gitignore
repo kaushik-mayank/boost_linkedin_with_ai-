@@ -1,0 +1,16 @@
+# Environment secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+output/
+data/*.db
+memory/*.json
+memory/*.md
+
+# OS files
+.DS_Store

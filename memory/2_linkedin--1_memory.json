@@ -1,0 +1,94 @@
+{
+  "project_id": 2,
+  "project_name": "Linkedin  1",
+  "niche": "Tech/AI/Antropic/Claude/IT/Startups",
+  "audience": "Student/IT Professional/Founders/Vibe coders/AiML/Data engineers/Data Scientist/Data Analyst/ Business Owners/ AI enthusiasts",
+  "goal": "Grow followers",
+  "strategy": {
+    "positioning": "Demystifying AI for tech enthusiasts",
+    "audience_persona": "Meet Alex, a curious IT professional seeking practical AI applications, frustrated with theoretical jargon, and eager to leverage AI for business growth. Alex values data-driven insights and real-world case studies. Alex's goal is to stay updated on the latest AI trends and tools.",
+    "content_pillars": [
+      "AI Automation",
+      "Tech Innovations",
+      "Myth Busting",
+      "Case Studies",
+      "Future Trends"
+    ],
+    "voice": "Blunt, informative, engaging",
+    "funnel_focus": "Reach, as building awareness and attracting new followers is crucial for a starting account",
+    "north_star_metric": "Engagement rate, as it indicates the account's ability to resonate with the target audience and spark meaningful conversations",
+    "kpi_targets": "20 new followers and 5 comments per week",
+    "phase": "LAUNCH, as the account is starting from scratch and needs to rapidly build momentum and visibility"
+  },
+  "total_weeks_run": 1,
+  "stats_trend": [
+    {
+      "week_number": 1,
+      "followers": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    }
+  ],
+  "weeks": [
+    {
+      "week_number": 1,
+      "week_theme": "Introducing AI for tech enthusiasts",
+      "post_count": 6,
+      "reasoning": "Since there's no history yet, the focus is on creating a foundation of content that showcases the account's positioning and appeals to the target audience. The goal is to attract 20 new followers and encourage 5 comments per week, which requires a mix of engaging and informative posts. The strategy will be adjusted based on the performance of these initial posts.",
+      "cadence_plan": {
+        "Monday": 1,
+        "Tuesday": 1,
+        "Wednesday": 2,
+        "Thursday": 1,
+        "Friday": 1
+      },
+      "posts": [
+        {
+          "post_code": "P2-W1-01",
+          "format": "story",
+          "funnel_job": "reach",
+          "hook": "What if AI could simplify your workload?",
+          "performance": null
+        },
+        {
+          "post_code": "P2-W1-02",
+          "format": "contrarian take",
+          "funnel_job": "trust",
+          "hook": "The AI hype is real, but are we overlooking its limitations?",
+          "performance": null
+        },
+        {
+          "post_code": "P2-W1-03",
+          "format": "how-to list",
+          "funnel_job": "reach",
+          "hook": "Ready to get started with AI?",
+          "performance": null
+        },
+        {
+          "post_code": "P2-W1-04",
+          "format": "case-style breakdown",
+          "funnel_job": "trust",
+          "hook": "Real-world example: How AI transformed a business",
+          "performance": null
+        },
+        {
+          "post_code": "P2-W1-05",
+          "format": "question/poll-style",
+          "funnel_job": "reach",
+          "hook": "What's the most significant challenge you face when implementing AI?",
+          "performance": null
+        },
+        {
+          "post_code": "P2-W1-06",
+          "format": "personal lesson",
+          "funnel_job": "trust",
+          "hook": "My biggest AI mistake and what I learned from it",
+          "performance": null
+        }
+      ],
+      "analysis": {}
+    }
+  ],
+  "past_reviews": [],
+  "generated_at": "2026-07-09T00:05:24.821475"
+}

@@ -1,0 +1,169 @@
+{
+  "project_id": 1,
+  "project_name": "1",
+  "niche": "tech",
+  "audience": "founder",
+  "goal": "Grow followers",
+  "strategy": {
+    "positioning": "Actionable tech insights for founders",
+    "audience_persona": "Ambitious startup founders seeking scalable growth, facing limited resources and uncertain decisions, driven by innovation and impact",
+    "content_pillars": [
+      "Tech Trends",
+      "Founder Stories",
+      "Growth Hacks",
+      "Industry Insights",
+      "Innovation"
+    ],
+    "voice": "Blunt, practical, warm",
+    "funnel_focus": "Reach, as growing followers is the primary goal and increasing visibility is crucial for a new account",
+    "north_star_metric": "Engagement rate, as it indicates the account's ability to resonate with the target audience and spark meaningful conversations",
+    "kpi_targets": "10-20 new followers, 2-5 post engagements, and 1-2 meaningful comments per week"
+  },
+  "total_weeks_run": 2,
+  "stats_trend": [
+    {
+      "week_number": 1,
+      "followers": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    }
+  ],
+  "weeks": [
+    {
+      "week_number": 1,
+      "week_theme": "Scaling with Limited Resources",
+      "post_count": 7,
+      "reasoning": "Since last week was the first week with no existing followers or engagement, the focus is on maximizing visibility and appeal to a broad audience. The strategy remains to prioritize reach and drive engagement through actionable tech insights. The introduction of 'claude fable' as a current trend/topic flagged by the user will be incorporated into the content plan.",
+      "cadence_plan": {},
+      "posts": [
+        {
+          "post_code": "P1-W1-01",
+          "format": "story",
+          "funnel_job": "reach",
+          "hook": "What if I told you that limited resources can be a blessing in disguise for startup founders?",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-02",
+          "format": "contrarian take",
+          "funnel_job": "trust",
+          "hook": "The conventional wisdom on startup growth is wrong - here's why",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-03",
+          "format": "how-to list",
+          "funnel_job": "reach",
+          "hook": "5 actionable tips to help you scale your startup with limited resources",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-04",
+          "format": "personal lesson",
+          "funnel_job": "trust",
+          "hook": "My biggest mistake as a startup founder - and what I learned from it",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-05",
+          "format": "case-style breakdown",
+          "funnel_job": "convert",
+          "hook": "How Claude Fable is revolutionizing the startup landscape - a case study",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-06",
+          "format": "question/poll-style",
+          "funnel_job": "reach",
+          "hook": "What's the biggest challenge you're facing as a startup founder?",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W1-07",
+          "format": "how-to list",
+          "funnel_job": "trust",
+          "hook": "7 essential tools for startup founders to scale with limited resources",
+          "performance": null
+        }
+      ],
+      "analysis": {
+        "what_worked": [],
+        "what_flopped": [],
+        "insights": [
+          "No data was provided to analyze performance",
+          "The account has no followers, which may indicate a need to revisit the positioning or content pillars",
+          "The lack of engagement rate and profile views suggests the content may not be resonating with the target audience"
+        ],
+        "next_week_directives": [
+          "Test a variety of post formats to gauge audience response",
+          "Focus on creating engaging hooks to drive visibility and appeal",
+          "Experiment with different content pillars to find what resonates with the target audience"
+        ],
+        "strategy_tweaks": "Hold course, but consider revisiting the positioning and content pillars if next week's results do not show improvement",
+        "confidence_note": "This analysis is unreliable due to the lack of data provided"
+      }
+    },
+    {
+      "week_number": 2,
+      "week_theme": "Exploring the intersection of tech and innovation for startup growth",
+      "post_count": 5,
+      "reasoning": "Given the lack of data from last week, we're experimenting with different formats and content pillars to gauge audience response. We're focusing on creating engaging hooks to drive visibility and appeal. Our goal is to attract 10-20 new followers and spark meaningful conversations.",
+      "cadence_plan": {},
+      "posts": [
+        {
+          "post_code": "P1-W2-01",
+          "format": "story",
+          "funnel_job": "reach",
+          "hook": "I still remember the day I realized my startup was stuck in neutral",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W2-02",
+          "format": "contrarian take",
+          "funnel_job": "trust",
+          "hook": "You've been told to always follow the latest tech trends, but what if that's a mistake?",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W2-03",
+          "format": "how-to list",
+          "funnel_job": "trust",
+          "hook": "Want to know the secret to making your startup more innovative?",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W2-04",
+          "format": "personal lesson",
+          "funnel_job": "trust",
+          "hook": "I learned a valuable lesson about scalability the hard way",
+          "performance": null
+        },
+        {
+          "post_code": "P1-W2-05",
+          "format": "question/poll-style",
+          "funnel_job": "reach",
+          "hook": "What's the biggest challenge you're facing in your startup journey?",
+          "performance": null
+        }
+      ],
+      "analysis": {
+        "what_worked": [],
+        "what_flopped": [],
+        "insights": [
+          "No data was entered for post performance, making it difficult to assess what worked and what didn't",
+          "The account has zero followers, indicating a need to focus on reach and awareness",
+          "The lack of engagement rate data suggests that the account is not resonating with its target audience"
+        ],
+        "next_week_directives": [
+          "Enter performance data for each post to track progress",
+          "Focus on creating content that appeals to a wider audience to increase reach",
+          "Experiment with different formats, such as video or carousel posts, to boost engagement"
+        ],
+        "strategy_tweaks": "Hold course",
+        "confidence_note": "This analysis is unreliable due to the lack of data, making it difficult to draw meaningful conclusions."
+      }
+    }
+  ],
+  "past_reviews": [],
+  "generated_at": "2026-07-08T23:52:36.325327"
+}
